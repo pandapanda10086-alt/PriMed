@@ -1,0 +1,12 @@
+node_modules/
+dist/
+target/
+__pycache__/
+.venv/
+.env
+.idea/
+*.log
+*.docx
+*.pt
+*.pth
+data/
